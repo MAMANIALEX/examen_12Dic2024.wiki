@@ -11,4 +11,4 @@
    [[Manual del Plan de Marketing digital](https://docs.google.com/document/d/1McrEyxDmD1_chrSUyloOYkgDxZ7gspq9NrIDTIF-NP0/edit?usp=sharing)]
    
    ### Se adjunta las ventas en tecnología de empresa utilizando Plan
-   [[(Ventas Anuales Tecnológicas]https://docs.google.com/spreadsheets/d/1H3s51oAl1NriE-yie9dAgerHxZSqtQ5VYoZlwrKVCMU/edit?usp=sharing)]
+   [[(Ventas Anuales Tecnológicas](https://docs.google.com/spreadsheets/d/1H3s51oAl1NriE-yie9dAgerHxZSqtQ5VYoZlwrKVCMU/edit?usp=sharing)]
